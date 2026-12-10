@@ -6,7 +6,7 @@ window.PORTAFOLIO_CONFIG = {
   estudiante: "Luis Alfonso Suárez Sánchez",
   numeroControl: "21051516",
   docente: "Miguel Salazar del Bosque",
-  fechaPortada: "12/26",
+  fechaPortada: "09/12/26",
 
  logos: [
     { etiqueta: "TecNM", ruta: "assets/escudo-tecnm.png", usarImagen: true },
