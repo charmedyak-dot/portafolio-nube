@@ -157,8 +157,8 @@ window.PORTAFOLIO_EVIDENCIAS = {
           id: "u3-3.2",
           codigo: "3.2",
           titulo: "Utilización de microservicios de MS Azure",
-          descripcion: "Práctica de integración y consumo de microservicios en Microsoft Azure.",
-          archivo: "",
+          descripcion: "Consumo de microservicios de geocodificación y clima de Azure Maps mediante una aplicación web local.",
+          archivo: "evidencias/U3/A3.2-LASS.pdf",
           tipo: "pdf"
         },
         {
