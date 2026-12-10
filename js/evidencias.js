@@ -108,8 +108,8 @@ window.PORTAFOLIO_EVIDENCIAS = {
           id: "u2-2.3.1",
           codigo: "2.3.1",
           titulo: "Rentar un servidor Ubuntu en Microsoft Azure",
-          descripcion: "Despliegue y administración básica de una máquina virtual Ubuntu en Azure.",
-          archivo: "",
+          descripcion: "Despliegue de una máquina virtual Ubuntu en Azure, instalación de Apache2 y publicación de un formulario web de inicio de sesión.",
+          archivo: "evidencias/U2/A2.3.1-LASS.pdf",
           tipo: "pdf"
         },
         {
