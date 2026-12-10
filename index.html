@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Evidencias — Cómputo en la Nube, Ingeniería en Sistemas Computacionales, TecNM Saltillo." />
+  <title>Portafolio de Evidencias — Cómputo en la Nube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Barra superior solo para móvil -->
+  <header class="mobile-header">
+    <button class="menu-btn" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <span class="mobile-title">Portafolio · Cómputo en la Nube</span>
+    <button class="theme-btn" id="themeToggleMobile" aria-label="Cambiar tema" title="Cambiar tema">◐</button>
+  </header>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <div class="app-layout">
+    <!-- Barra lateral fija -->
+    <aside class="sidebar" id="sidebar" aria-label="Navegación del portafolio">
+      <div class="sidebar-top">
+        <div class="brand">
+          <div class="brand-badge">☁</div>
+          <div>
+            <strong>Cómputo en la Nube</strong>
+            <small>TecNM · Saltillo</small>
+          </div>
+        </div>
+        <button class="theme-btn desktop-only" id="themeToggle" aria-label="Cambiar tema" title="Modo claro / oscuro">◐</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <p class="nav-group-label">General</p>
+        <a href="#portada" class="nav-item active">Portada</a>
+        <a href="#indice" class="nav-item">Índice</a>
+        <a href="#introduccion" class="nav-item">Introducción</a>
+        <a href="#objetivos" class="nav-item">Objetivos</a>
+
+        <p class="nav-group-label">Evidencias</p>
+        <a href="#unidad-1" class="nav-item">Unidad 1 · Conceptos</a>
+        <a href="#unidad-2" class="nav-item">Unidad 2 · Arquitectura</a>
+        <a href="#unidad-3" class="nav-item">Unidad 3 · Desarrollo</a>
+        <a href="#unidad-4" class="nav-item">Unidad 4 · Seguridad</a>
+        <a href="#unidad-5" class="nav-item">Unidad 5 · Proyecto Final</a>
+
+        <p class="nav-group-label">Cierre</p>
+        <a href="#reflexion-final" class="nav-item">Reflexión y Conclusión</a>
+        <a href="#anexos" class="nav-item">Anexos</a>
+      </nav>
+
+      <div class="sidebar-footer" id="sidebarFooter"></div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+      <!-- 1. Portada -->
+      <section class="section hero-section" id="portada">
+        <div class="hero-card">
+          <div class="hero-logos" id="heroLogos"></div>
+          <span class="hero-kicker" id="heroMateria">Cómputo en la Nube</span>
+          <h1 id="heroTitle">Portafolio de Evidencias</h1>
+          <p class="hero-desc">
+            Recopilación de actividades, prácticas de laboratorio, análisis técnicos y proyectos desarrollados a lo largo del curso.
+          </p>
+
+          <dl class="meta-grid" id="portadaMeta"></dl>
+
+          <div class="hero-actions">
+            <a href="#evidencias" class="btn btn-primary">Ver evidencias</a>
+            <a href="#unidad-5" class="btn btn-secondary">Ir al Proyecto Final</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Índice -->
+      <section class="section" id="indice">
+        <div class="section-head">
+          <span class="section-kicker">Estructura del curso</span>
+          <h2>Índice</h2>
+        </div>
+        <div class="index-grid" id="indiceGrid"></div>
+      </section>
+
+      <!-- 3. Introducción -->
+      <section class="section" id="introduccion">
+        <div class="section-head">
+          <span class="section-kicker">Presentación</span>
+          <h2>Introducción</h2>
+        </div>
+        <div class="panel" id="introduccionContent"></div>
+      </section>
+
+      <!-- 4. Objetivos -->
+      <section class="section" id="objetivos">
+        <div class="section-head">
+          <span class="section-kicker">Propósitos</span>
+          <h2>Objetivos</h2>
+        </div>
+        <div class="objectives-grid" id="objetivosContent"></div>
+      </section>
+
+      <!-- 5. Evidencias de Aprendizaje (Unidades 1 a 4) -->
+      <section class="section" id="evidencias">
+        <div class="section-head">
+          <span class="section-kicker">Unidades 1 a 4</span>
+          <h2>Evidencias de Aprendizaje</h2>
+        </div>
+
+        <div class="toolbar">
+          <div class="unit-pills" id="unitPills"></div>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-box"
+            placeholder="Buscar actividad por código o tema (ej. AWS, Docker, Wireshark)..."
+            aria-label="Buscar actividad"
+          />
+        </div>
+
+        <div id="evidenciasContainer" class="units-stack"></div>
+      </section>
+
+      <!-- 6. Unidad 5 — Diseño y desarrollo -->
+      <section class="section" id="unidad-5">
+        <div class="section-head">
+          <span class="section-kicker">Unidad 5 · Integración</span>
+          <h2>Diseño y Desarrollo</h2>
+        </div>
+        <div id="unidad5Container" class="u5-grid"></div>
+      </section>
+
+      <!-- 7. Reflexión Final y Conclusión -->
+      <section class="section" id="reflexion-final">
+        <div class="section-head">
+          <span class="section-kicker">Cierre</span>
+          <h2>Reflexión Final y Conclusión</h2>
+        </div>
+        <div id="closingContent" class="closing-grid"></div>
+      </section>
+
+      <!-- 8. Anexos -->
+      <section class="section" id="anexos">
+        <div class="section-head">
+          <span class="section-kicker">Material Complementario</span>
+          <h2>Anexos</h2>
+        </div>
+        <div id="anexosContainer" class="anexos-grid"></div>
+      </section>
+
+      <footer class="main-footer" id="mainFooter"></footer>
+    </main>
+  </div>
+
+  <!-- Visor integrado para PDF y Video MP4 -->
+  <div class="modal" id="viewerModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-code" id="modalCode"></span>
+          <h3 id="modalTitle">Evidencia</h3>
+        </div>
+        <div class="modal-actions">
+          <a id="modalExternal" class="btn btn-small btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Abrir aparte ↗</a>
+          <button class="modal-close" id="modalClose" aria-label="Cerrar visor">✕</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/evidencias.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
