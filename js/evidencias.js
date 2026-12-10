@@ -229,9 +229,9 @@ window.PORTAFOLIO_EVIDENCIAS = {
         {
           id: "u4-4.5",
           codigo: "4.5",
-          titulo: "Políticas de ciberseguridad en CN",
-          descripcion: "Definición y análisis de políticas de ciberseguridad aplicadas a entornos en la nube.",
-          archivo: "",
+          titulo: "Clasificación de políticas de ciberseguridad en CN",
+          descripcion: "Clasificación a mano de 29 políticas de ciberseguridad en las categorías de Humanos, Dispositivo y Software.",
+          archivo: "evidencias/U4/A4.5-LASS.pdf",
           tipo: "pdf"
         },
         {
